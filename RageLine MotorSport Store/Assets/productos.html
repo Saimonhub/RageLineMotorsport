@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Productos - RageLine MotorSport</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo">RageLine MotorSport Store</div>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="productos.html" class="active">Productos</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="blogs.html">Blogs</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+    <a href="carrito.html" class="cart">
+      🛒 Carrito (<span id="contadorCarrito">0</span>)
+    </a>
+  </header>
+
+  <main class="productos-container">
+    <h1 class="productos-title">Nuestros Productos</h1>
+
+    <section class="products-grid">
+<article class="product-card">
+      <img src="imagenes/Volante G923.webp" alt="Volante Logitech G923" />
+      <h3><a href="detalleProducto.html?id=1">Volante Logitech G923</a></h3>
+      <p>TrueForce - Simulación de última generación</p>
+      <p class="price">$320.000</p>
+      <button class="add-to-cart" data-id="1">Agregar al carrito</button>
+    </article>
+
+    <article class="product-card">
+      <img src="imagenes/Playset.webp" alt="Playseat Evolution" />
+      <h3><a href="detalleProducto.html?id=2">Playseat Evolution</a></h3>
+      <p>Asiento de simulación ajustable</p>
+      <p class="price">$450.000</p>
+      <button class="add-to-cart" data-id="2">Agregar al carrito</button>
+    </article>
+
+    <article class="product-card">
+      <img src="imagenes/PedalesTurmaster.jpg" alt="Pedales Thrustmaster T-LCM" />
+      <h3><a href="detalleProducto.html?id=3">Pedales Thrustmaster T-LCM</a></h3>
+      <p>Pedales magnéticos de alta precisión</p>
+      <p class="price">$199.000</p>
+      <button class="add-to-cart" data-id="3">Agregar al carrito</button>
+    </article>
+
+    
+    <article class="product-card">
+      <img src="imagenes/ast1.jpg" alt="Auto Escala 1/41 Aston Martin " />
+      <h3><a href="detalleProducto.html?id=4">Aston Martin F1 temporada 2024</a></h3>
+      <p>Aston Martin F1 temporada 2024 Fernando Alonso LIvery Oficial</p>
+      <p class="price">$12.000</p>
+      <button class="add-to-cart" data-id="4">Agregar al carrito</button>
+    </article>
+
+    
+    <article class="product-card">
+      <img src="imagenes/visa1.jpg" alt="Auto F1 Escala 1/41 Visa CashApp " />
+      <h3><a href="detalleProducto.html?id=5">Visa CashApp F1</a></h3>
+      <p>Visa CashApp Isack Hadjar Temporada 2025 Rokie LIvery Miami </p>
+      <p class="price">$8.900</p>
+      <button class="add-to-cart" data-id="5">Agregar al carrito</button>
+    </article>
+
+    
+    <article class="product-card">
+      <img src="imagenes/alp1.jpg" alt="Auto F1 Escala 1/24 Alpine " />
+      <h3><a href="detalleProducto.html?id=6">Auto F1 escala 1/41 Piere Gasly  </a></h3>
+      <p>Auto F1 escala 1/41 Piere Gasly Temporada 2024 LIvery Oficial </p>
+      <p class="price">$9.000</p>
+      <button class="add-to-cart" data-id="6">Agregar al carrito</button>
+    </article>
+
+      <article class="product-card">
+      <img src="imagenes/wl1.jpg" alt="Williams F1 Temporada 1994 " />
+      <h3><a href="detalleProducto.html?id=7">Williams F1 1994 </a></h3>
+      <p>F1 Formula 1 Temporada 1994 de Nigell Mansell </p>
+      <p class="price">$9.000</p>
+      <button class="add-to-cart" data-id="7">Agregar al carrito</button>
+    </article>
+
+    <article class="product-card">
+      <img src="imagenes/Volante Moza F1.png" alt="Volante Moza Tipo F1 " />
+      <h3><a href="detalleProducto.html?id=8">Volante Moza </a></h3>
+      <p>Volante Moza Tipo F1</p>
+      <p class="price">$189.000</p>
+      <button class="add-to-cart" data-id="8">Agregar al carrito</button>
+    </article>
+
+
+    </section>
+  </main>
+  
+  </footer>
+    <footer class="footer">
+    <div class="footer-left">
+      <div class="site-name">RageLine MotorSport</div>
+      <div class="payments">
+        <img src="imagenes/LogoVisa.jpg" alt="Visa" />
+        <img src="imagenes/LogoMasterCard.webp" alt="Mastercard" />
+      </div>
+    </div>
+    <div class="footer-right">
+      <p>Cliquea Aquí para enterarte de todo.</p>
+      <form id="newsletter-form">
+        <input type="email" placeholder="Enter Email" required />
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </footer>
+
+  
+  <script src="js/productos.js"></script>
+  <script src="js/detalleProducto.js"></script>
+  <script src="js/carrito.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

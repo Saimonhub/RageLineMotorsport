@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Carrito - RageLine MotorSport</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo">RageLine MotorSport Store</div>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="productos.html">Productos</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="blogs.html">Blogs</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+    <a href="carrito.html" class="cart">
+      🛒 Carrito (<span id="contadorCarrito">0</span>)
+    </a>
+  </header>
+
+  <main class="carrito-container">
+    <h1>Mi Carrito</h1>
+    <section id="carritoItems" class="products-grid">
+
+    </section>
+
+    <div class="carrito-total">
+      <h2>Total: $<span id="totalCarrito">0.000</span></h2>
+      <button id="comprarBtn">Finalizar Compra</button>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-left">
+      <div class="site-name">RageLine MotorSport</div>
+      <div class="payments">
+        <img src="imagenes/LogoVisa.jpg" alt="Visa" />
+        <img src="imagenes/LogoMasterCard.webp" alt="Mastercard" />
+      </div>
+    </div>
+    <div class="footer-right">
+      <p>Cliquea Aquí para enterarte de todo.</p>
+      <form id="newsletter-form">
+        <input type="email" placeholder="Enter Email" required />
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </footer>
+
+  <script src="js/productos.js"></script>
+  <script src="js/detalleProducto.js"></script>
+  <script src="js/carrito.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

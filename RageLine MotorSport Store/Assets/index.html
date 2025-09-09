@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RageLine MotorSport</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo">RageLine MotorSport Store</div>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="productos.html">Productos</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="blogs.html">Blogs</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+                                      
+    <a href="carrito.html" class="cart">
+      🛒 Carrito (<span id="contadorCarrito">0</span>)
+    </a>
+  </header>
+
+  <div class="user-links">
+    <a href="login.html">Iniciar sesión</a> | <a href="registro.html">Registrar usuario</a>
+  </div>
+
+  <section class="main-banner">
+    <div class="banner-text">
+      <h1>RageLine MotorSport Store</h1>
+      <p>En la búsqueda de la excelencia, la velocidad es solo el primer paso. Nuestros productos están diseñados para aquellos que no se conforman con ser rápidos, sino que aspiran a ser los mejores.
+        Nuestras soluciones tecnológicas no solo optimizan tu rendimiento y agilizan tus procesos, sino que también te proporcionan la precisión, fiabilidad y ventaja estratégica necesarias para sobresalir en un mercado competitivo. Con una integración impecable y una interfaz intuitiva, te liberarás de las limitaciones técnicas para concentrarte en lo que realmente importa: dominar tu campo.
+        Eleva tu potencial y transforma tu velocidad en maestría. Con nosotros, no solo serás rápido, serás uno de los mejores.</p>
+      <a href="productos.html">
+      <button>Ver productos</button>
+</a>
+    </div>
+    <div class="banner-image">
+      <img src="imagenes/LogoRageLine.png" alt="Banner" />
+    </div>
+  </section>
+
+  
+
+  <section id="productos" class="products-grid">
+
+    <article class="product-card">
+      <img src="imagenes/Volante G923.webp" alt="Volante Logitech G923" />
+      <h3><a href="detalleProducto.html?id=1">Volante Logitech G923</a></h3>
+      <p>TrueForce - Simulación de última generación</p>
+      <p class="price">$320.000</p>
+      <button class="add-to-cart" data-id="1">Agregar al carrito</button>
+    </article>
+
+    <article class="product-card">
+      <img src="imagenes/Playset.webp" alt="Playseat Evolution" />
+      <h3><a href="detalleProducto.html?id=2">Playseat Evolution</a></h3>
+      <p>Asiento de simulación ajustable</p>
+      <p class="price">$450.000</p>
+      <button class="add-to-cart" data-id="2">Agregar al carrito</button>
+    </article>
+
+    <article class="product-card">
+      <img src="imagenes/PedalesTurmaster.jpg" alt="Pedales Thrustmaster T-LCM" />
+      <h3><a href="detalleProducto.html?id=3">Pedales Thrustmaster T-LCM</a></h3>
+      <p>Pedales magnéticos de alta precisión</p>
+      <p class="price">$199.000</p>
+      <button class="add-to-cart" data-id="3">Agregar al carrito</button>
+    </article>
+
+    
+    <article class="product-card">
+      <img src="imagenes/ast1.jpg" alt="Auto Escala 1/41 Aston Martin " />
+      <h3><a href="detalleProducto.html?id=4">Aston Martin F1 temporada 2024</a></h3>
+      <p>Aston Martin F1 temporada 2024 Fernando Alonso LIvery Oficial</p>
+      <p class="price">$12.000</p>
+      <button class="add-to-cart" data-id="4">Agregar al carrito</button>
+    </article>
+
+    
+    <article class="product-card">
+      <img src="imagenes/visa1.jpg" alt="Auto F1 Escala 1/41 Visa CashApp " />
+      <h3><a href="detalleProducto.html?id=5">Visa CashApp F1</a></h3>
+      <p>Visa CashApp Isack Hadjar Temporada 2025 Rokie LIvery Miami </p>
+      <p class="price">$8.900</p>
+      <button class="add-to-cart" data-id="5">Agregar al carrito</button>
+    </article>
+
+    
+    <article class="product-card">
+      <img src="imagenes/alp1.jpg" alt="Auto F1 Escala 1/24 Alpine " />
+      <h3><a href="detalleProducto.html?id=6">Auto </a></h3>
+      <p>Auto F1 escala 1/41 Piere Gasly Temporada 2024 LIvery Oficial </p>
+      <p class="price">$9.000</p>
+      <button class="add-to-cart" data-id="6">Agregar al carrito</button>
+    </article>
+
+  </section>
+
+  <footer class="footer">
+    <div class="footer-left">
+      <div class="site-name">RageLine MotorSport</div>
+    
+      <div class="payments">
+        <img src="imagenes/LogoVisa.jpg" alt="Visa" />
+        <img src="imagenes/LogoMasterCard.webp" alt="Mastercard" />
+      </div>
+    </div>
+    <div class="footer-right">
+      <p>Cliquea Aquí para enterarte de todo.</p>
+      <form id="newsletter-form">
+        <input type="email" placeholder="Enter Email" required />
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </footer>
+
+
+  <script src="js/home.js"></script>
+</body>
+</html>
